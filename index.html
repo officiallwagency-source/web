@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lw Agency | Facebook Ads</title>
+<meta name="claude:search" content="Website for Lw Agency, a Facebook ads media agency. Visitors read the services and fill an enquiry form that opens WhatsApp with their details. Cobalt blue and marigold landing page.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--fg:#14213d;--soft:#eef2ff;--blue:#2447d5;--sun:#ffb703;--line:#cdd6f4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1630;--fg:#eef1ff;--soft:#18234a;--blue:#8aa2ff;--line:#304078}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1630;--fg:#eef1ff;--soft:#18234a;--blue:#8aa2ff;--line:#304078}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 Figtree,system-ui,sans-serif}
+.wrap{max-width:1000px;margin:auto;padding:20px}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+nav{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:1.5rem;font-weight:800}
+button,.btn{font:600 1rem Figtree,system-ui,sans-serif;background:var(--sun);color:#14213d;border:0;border-radius:8px;padding:12px 22px;cursor:pointer;text-decoration:none;display:inline-block}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px;align-items:center;padding:48px 0}
+h1{font-size:clamp(2.4rem,7vw,4rem);margin-bottom:16px}
+.hero p{margin-bottom:24px}
+.ad{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px;transform:rotate(2deg)}
+.pic{background:#2447d5;color:#fff;border-radius:8px;padding:56px 20px;margin:12px 0;font:800 2rem/1.15 'Bricolage Grotesque',sans-serif}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+h2{font-size:2rem;margin:32px 0 8px}
+.svc{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:22px 0;border-bottom:1px solid var(--line)}
+.svc div{flex:1 1 260px}
+h3{color:var(--blue);font-size:1.35rem}
+footer{padding:40px 0;text-align:center}
+dialog{margin:auto;width:min(440px,94vw);max-height:90vh;border:0;border-radius:14px;padding:22px;background:var(--bg);color:var(--fg)}
+dialog::backdrop{background:rgba(5,10,30,.65)}
+label{display:block;font-weight:600;margin-top:12px}
+input,select,textarea{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--soft);color:var(--fg)}
+.x{background:none;color:var(--fg);padding:4px 10px}
+#send{width:100%;margin-top:18px}
+#after{margin-top:12px}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+@keyframes float{50%{transform:translateY(-14px) rotate(-1deg)}}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(255,183,3,0)}}
+@keyframes shine{to{background-position:-200% 0}}
+@keyframes pop{from{opacity:0;transform:scale(.7)}}
+nav{animation:up .6s both}
+h1{animation:up .8s .1s both}
+.hero p{animation:up .8s .25s both}
+.hero>div>button{animation:up .8s .4s both,pulse 2s 1.4s infinite;box-shadow:0 0 0 0 rgba(255,183,3,.7)}
+.ad{animation:float 4s ease-in-out infinite}
+.pic{background:linear-gradient(110deg,#2447d5 35%,#5b7cff 50%,#2447d5 65%) 0 0/200% 100%;animation:shine 3s linear infinite}
+.pic{transition:opacity .3s}
+button,.btn{transition:translate .2s,scale .2s}
+button:hover,.btn:hover{translate:0 -3px;scale:1.05}
+.svc{transition:padding .3s,background .3s}
+.svc:hover{padding-left:14px;padding-right:14px;background:var(--soft)}
+.js .svc{opacity:0;translate:-40px 0;transition:opacity .7s,translate .7s,padding .3s,background .3s}
+.js .svc.in{opacity:1;translate:0 0}
+dialog[open]{animation:pop .35s cubic-bezier(.2,1.4,.4,1)}
+.tick{display:inline-block;color:var(--blue);font-size:1.6rem;animation:pop .5s}
+.fly{position:fixed;left:-60px;width:34px;fill:var(--blue);opacity:.55;pointer-events:none;z-index:5;animation:fly linear infinite}
+@keyframes fly{25%{translate:28vw -60px;rotate:-12deg}50%{translate:55vw 20px;rotate:10deg}75%{translate:80vw -50px;rotate:-10deg}100%{translate:calc(100vw + 120px) -10px}}
+.fly.go{left:45%;top:70%;width:80px;opacity:1;animation:go 1.2s ease-in forwards}
+@keyframes go{to{translate:60vw -90vh;rotate:-30deg;scale:.3;opacity:0}}
+.laptop{max-width:520px;margin:10px auto 40px;perspective:900px}
+.lid{width:84%;margin:auto;aspect-ratio:16/10;background:#14213d;color:#fff;border:10px solid #8a93ad;border-bottom-width:14px;border-radius:14px 14px 0 0;padding:14px;display:flex;flex-direction:column;transform-origin:bottom;animation:open 5s ease-in-out infinite}
+.base{height:16px;background:#8a93ad;border-radius:3px 3px 16px 16px}
+.bars{flex:1;display:flex;align-items:flex-end;gap:6%;padding-top:12px;min-height:0}
+.bars i{flex:1;height:30%;background:#ffb703;border-radius:4px 4px 0 0;transform-origin:bottom;animation:grow 5s ease-out infinite}
+.bars i:nth-child(2){height:45%;animation-delay:.1s}.bars i:nth-child(3){height:58%;animation-delay:.2s}.bars i:nth-child(4){height:76%;animation-delay:.3s}.bars i:nth-child(5){height:100%;animation-delay:.4s}
+@keyframes open{0%,100%{transform:rotateX(-85deg)}20%,85%{transform:rotateX(0)}}
+@keyframes grow{0%,18%{transform:scaleY(0)}45%,100%{transform:scaleY(1)}}
+.pay{text-align:center}
+.help{position:fixed;right:16px;bottom:16px;padding-bottom:env(safe-area-inset-bottom,0px);z-index:15}
+.help summary{list-style:none;width:62px;height:62px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-size:30px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3);animation:pulse 2s infinite}
+.help summary::-webkit-details-marker{display:none}
+.help div{position:absolute;right:0;bottom:calc(74px + env(safe-area-inset-bottom,0px));width:200px;display:grid;gap:10px;padding:14px;text-align:center;background:var(--bg);border:1px solid var(--line);border-radius:14px}
+.help[open] div{animation:pop .3s}
+footer{padding-bottom:110px}
+.page{display:none;position:fixed;inset:0;z-index:20;overflow:auto;background:var(--bg);padding-top:env(safe-area-inset-top,0px)}
+.page:target{display:block}
+.page p{margin:12px 0}
+a{color:var(--blue)}a.btn{color:#14213d}
+.pay form button{margin-top:14px}
+#qr{background:#fff;padding:16px;width:232px;margin:20px auto 12px;border-radius:12px}
+@media (prefers-reduced-motion:reduce){.fly{display:none}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><span class="logo">Lw Agency</span><button data-s="">Get Started</button></nav>
+<section class="hero">
+ <div><h1>Facebook ads that bring you customers</h1><p>We plan, design and run your ads. You focus on your business.</p><button data-s="">Get a free consultation</button></div>
+ <div class="ad" aria-label="Sample ad"><b>Your Business</b><br><small>Sponsored</small><div class="pic">Your offer, seen by the right people</div><div class="row"><span>This could be your ad</span><button data-s="Facebook Ads Management">Get</button></div></div>
+</section>
+<div class="laptop" role="img" aria-label="Laptop showing an ad campaign chart"><div class="lid"><b>Your ad campaign</b><div class="bars"><i></i><i></i><i></i><i></i><i></i></div></div><div class="base"></div></div>
+<h2>Our services</h2>
+<div class="svc"><div><h3>Facebook Ads Management</h3><b>₹19</b><p>Campaign setup, audience targeting and daily optimisation.</p></div><button data-s="Facebook Ads Management">Get</button></div>
+<div class="svc"><div><h3>Lead Generation</h3><b>₹19</b><p>Ads that collect enquiries from interested people.</p></div><button data-s="Lead Generation">Get</button></div>
+<div class="svc"><div><h3>Ad Creative Design</h3><b>₹19</b><p>Image and video ads with clear copy.</p></div><button data-s="Ad Creative Design">Get</button></div>
+<div class="svc"><div><h3>Website Design</h3><b>₹19</b><p>WordPress websites and landing pages for your ads.</p></div><button data-s="Website Design">Get</button></div>
+<details class="help"><summary aria-label="Customer support">🎧</summary><div><b>Customer support</b><a class="btn" href="tel:+917565814596">Call us</a><a class="btn" href="https://wa.me/917565814596" target="_blank" rel="noopener">WhatsApp us</a></div></details>
+<footer><p><a href="#privacy">Privacy policy</a> | <a href="#terms">Terms of service</a> | <a href="#refund">Refund and cancellation</a></p>
+<p>© Lw Agency</p></footer></div>
+
+<section class="page" id="privacy"><div class="wrap"><a href="#top">Back to home</a><h2>Privacy policy</h2><p>We collect the name, company name, phone number, service, details and UTR number that you send us.</p><p>We use them only to contact you, check your payment and deliver the service. We do not sell them.</p><p>Your details reach us through WhatsApp, and payment happens in your UPI app. We never ask for your UPI PIN or OTP.</p><p>To have your details deleted, contact support.</p><p>Support: <a href="tel:+917565814596">+91 75658 14596</a></p></div></section>
+<section class="page" id="terms"><div class="wrap"><a href="#top">Back to home</a><h2>Terms of service</h2><p>Each service listed costs ₹19.</p><p>An order is confirmed only after we see the payment in our account.</p><p>Money charged by Facebook or Instagram to run ads is not included.</p><p>We do not guarantee any number of leads, sales or followers.</p><p>Support: <a href="tel:+917565814596">+91 75658 14596</a></p></div></section>
+<section class="page" id="refund"><div class="wrap"><a href="#top">Back to home</a><h2>Refund and cancellation</h2><p>You can cancel before work starts and get a full refund.</p><p>If you paid twice, or we cannot deliver, we refund the amount.</p><p>Once work has started, the fee is not refunded.</p><p>Ask for a refund within 7 days of payment, with your UTR number. Approved refunds are sent within 7 working days.</p><p>Support: <a href="tel:+917565814596">+91 75658 14596</a></p></div></section>
+<dialog id="d">
+<div class="row"><h3>Tell us about your business</h3><button class="x" type="button" id="close" aria-label="Close">✕</button></div>
+<form id="f">
+<label>Name<input name="Name" required></label>
+<label>Company name<input name="Company" required></label>
+<label>Phone number<input name="Phone" type="tel" pattern="[0-9+ ]{10,15}" required></label>
+<label>Service<select name="Service" required><option value="">Choose a service</option><option>Facebook Ads Management</option><option>Lead Generation</option><option>Ad Creative Design</option><option>Website Design</option></select></label>
+<label>Details<textarea name="Details" rows="3"></textarea></label>
+<button id="send">Submit</button>
+</form>
+<div id="payBox" class="pay" hidden>
+<div id="qr"></div>
+<p>Scan and pay <b>₹19</b><br>UPI ID: rudranshh@ptyes</p>
+<a id="upi" class="btn">Open UPI app</a>
+<form id="cf"><label>After paying, enter the 12-digit UTR number<input name="utr" inputmode="numeric" pattern="[0-9]{12}" required></label><button>Submit UTR</button></form>
+<p id="status" role="status"></p>
+<p id="after" hidden><a id="link" class="btn" target="_blank" rel="noopener">Open WhatsApp</a></p>
+</div>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+// Apna WhatsApp number yahan likhein: country code ke saath, bina + ya space. Example: 919876543210
+const WHATSAPP = "917565814596";
+const d = document.getElementById('d'), f = document.getElementById('f');
+// Udte hue paper planes
+function plane(box) {
+  const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  s.setAttribute('viewBox', '0 0 24 24');
+  s.setAttribute('class', 'fly');
+  s.setAttribute('aria-hidden', 'true');
+  s.innerHTML = '<path d="M1 3l22 9-22 9 4-9z"/>';
+  box.appendChild(s);
+  return s;
+}
+[[12, 11, 0], [40, 15, 3], [68, 13, 6], [86, 18, 1]].forEach(([top, time, wait]) => {
+  const p = plane(document.body);
+  p.style.top = top + '%';
+  p.style.animationDuration = time + 's';
+  p.style.animationDelay = wait + 's';
+});
+// Services scroll par slide hoke aati hain
+if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: .2 });
+  document.querySelectorAll('.svc').forEach(s => io.observe(s));
+}
+// Sample ad ka text badalta rehta hai
+const pic = document.querySelector('.pic'), lines = ['Your offer, seen by the right people', 'More enquiries for your business', 'More customers for your shop'];
+let n = 0;
+setInterval(() => { pic.style.opacity = 0; setTimeout(() => { pic.textContent = lines[++n % lines.length]; pic.style.opacity = 1; }, 300); }, 3000);
+const cf = document.getElementById('cf'), payBox = document.getElementById('payBox'), $ = id => document.getElementById(id);
+let order = '';
+document.querySelectorAll('[data-s]').forEach(b => b.onclick = () => {
+  f.Service.value = b.dataset.s;
+  f.hidden = false; payBox.hidden = true; $('after').hidden = true;
+  $('status').textContent = ''; cf.reset();
+  d.showModal();
+});
+$('close').onclick = () => d.close();
+f.onsubmit = e => {
+  e.preventDefault();
+  order = [...new FormData(f)].map(([k, v]) => k + ": " + v).join("\n");
+  const link = 'upi://pay?pa=rudranshh@ptyes&pn=Lw%20Agency&am=19.00&cu=INR';
+  f.hidden = true; payBox.hidden = false;
+  $('upi').href = link;
+  $('qr').textContent = '';
+  if (window.QRCode) new QRCode($('qr'), { text: link, width: 200, height: 200 });
+  else $('qr').textContent = 'QR could not load. Pay to the UPI ID below.';
+};
+cf.onsubmit = e => {
+  e.preventDefault();
+  const url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent('New order - Lw Agency\n' + order + '\nAmount: Rs 19\nUTR: ' + cf.utr.value + '\nPayment: to be verified');
+  $('link').href = url; $('after').hidden = false;
+  $('status').textContent = 'Payment not confirmed yet. Press Send in WhatsApp; we will check and reply.';
+  window.open(url, '_blank');
+  const p = plane(d); p.classList.add('go'); setTimeout(() => p.remove(), 1300);
+};
+</script>
+</body>
+</html>
